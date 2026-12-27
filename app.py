@@ -1,4 +1,3 @@
-from streamlit_calendar import calendar
 import streamlit as st
 from datetime import date
 
@@ -69,7 +68,7 @@ st.metric("Days Until Leave ❤️", days_left)
 # SHARED EVENTS CALENDAR
 # ==========================================
 
-
+from streamlit_calendar import calendar
 
 st.divider()
 
