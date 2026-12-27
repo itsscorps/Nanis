@@ -1,6 +1,6 @@
 import streamlit as st
 from datetime import date
-from streamlit_calendar import calendar
+
 
 
 #BACKGROUND COLOR CSS
@@ -69,7 +69,7 @@ st.metric("Days Until Leave ❤️", days_left)
 # ==========================================
 # SHARED EVENTS CALENDAR
 # ==========================================
-
+from streamlit_calendar import calendar
 
 st.divider()
 
